@@ -60,11 +60,12 @@ composer stan           # PHPStan level 5 (needs phpstan on PATH; runs on PHP 8.
 
 # Reproduce one CI cell, then clean up:
 composer matrix:test -- 8.2 11
-git checkout -- composer.json && composer install
+git checkout -- composer.json && composer update
 ```
 
 PHPStan 2.x cannot install on the PHP 7.3 cells, so it is not in `require-dev`; install it
-globally (or rely on the CI `quality` job). New code must analyse clean — the
+globally at the version pinned in `.github/workflows/tests.yml` (or rely on the CI `quality`
+job). New code must analyse clean — the
 `phpstan-baseline.neon` only freezes pre-existing cross-version polyfill artifacts; do not
 add to it without a documented rationale.
 

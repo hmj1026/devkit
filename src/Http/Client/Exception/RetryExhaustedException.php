@@ -26,7 +26,7 @@ class RetryExhaustedException extends RuntimeException
      * @param  ResponseInterface|null  $lastResponse  The final response received before giving up (null when only network errors were seen).
      * @param  Throwable|null  $previous
      */
-    public function __construct($message = '', ResponseInterface $lastResponse = null, Throwable $previous = null)
+    public function __construct($message = '', ?ResponseInterface $lastResponse = null, ?Throwable $previous = null)
     {
         parent::__construct($message, 0, $previous);
         $this->lastResponse = $lastResponse;

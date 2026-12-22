@@ -74,7 +74,7 @@ jobs:
           composer require --no-update \
             "monolog/monolog:${{ matrix.monolog }}" \
             "butschster/meta-tags:${{ matrix.meta_tags }}" \
-            "psr/simple-cache:^1.0 || ^2.0"
+            "psr/simple-cache:^1.0 || ^2.0 || ^3.0"
           composer require --no-update --dev \
             "laravel/framework:${{ matrix.laravel }}" \
             "orchestra/testbench:${{ matrix.testbench }}" \
@@ -114,9 +114,8 @@ jobs:
       # Monolog 3 · Flysystem 3) so the phpstan-baseline.neon stays faithful.
       - name: Install dependencies (Laravel 11 cell)
         # psr/simple-cache is pinned <3.0 deliberately: PSR-16 3.x typed
-        # CacheInterface::set()/get() and the test fixture (InMemoryCache) +
-        # phpstan-baseline entry for HttpUri.php track the <3.0 shape. Widening
-        # this would break the baseline count and the core suite fixture.
+        # CacheInterface::set()/get() and the phpstan-baseline entry for
+        # HttpUri.php tracks the <3.0 shape. The test matrix covers 3.x.
         run: |
           composer require --no-update \
             "monolog/monolog:^3.0" \

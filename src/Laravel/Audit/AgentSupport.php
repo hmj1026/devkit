@@ -11,7 +11,7 @@ class AgentSupport
      */
     protected $agent;
 
-    public function __construct(Agent $agent = null)
+    public function __construct(?Agent $agent = null)
     {
         $this->agent = $agent ?: new Agent();
     }

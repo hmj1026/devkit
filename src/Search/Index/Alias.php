@@ -28,7 +28,7 @@ class Alias
      * @param  array|null  $filter   Optional ES filter expression to apply per-document.
      * @param  string|null  $routing Optional routing value.
      */
-    public function __construct($alias, array $filter = null, $routing = null)
+    public function __construct($alias, ?array $filter = null, $routing = null)
     {
         $this->alias = (string) $alias;
         $this->filter = $filter;
@@ -55,7 +55,7 @@ class Alias
      * @param  array|null  $filter
      * @return $this
      */
-    public function setFilter(array $filter = null)
+    public function setFilter(?array $filter = null)
     {
         $this->filter = $filter;
 

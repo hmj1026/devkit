@@ -140,7 +140,7 @@ function matrix_run(array $row, bool $lowest, bool $dryRun): void
     $pins = [
         ['monolog/monolog', $row['monolog']],
         ['butschster/meta-tags', $row['meta_tags']],
-        ['psr/simple-cache', '^1.0 || ^2.0'],
+        ['psr/simple-cache', '^1.0 || ^2.0 || ^3.0'],
     ];
     $devPins = [
         ['laravel/framework', $row['laravel']],

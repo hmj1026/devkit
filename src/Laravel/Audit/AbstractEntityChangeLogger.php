@@ -32,7 +32,7 @@ trait AbstractEntityChangeLogger
         });
     }
 
-    public static function setAuditLogTarget(LogTargetContract $target = null)
+    public static function setAuditLogTarget(?LogTargetContract $target = null)
     {
         static::$auditLogTarget = $target;
     }

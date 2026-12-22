@@ -5,6 +5,14 @@ All notable changes to `hmj1026/devkit` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.2] - 2026-12-22
+
+### Fixed
+
+- **PHP 8.4 deprecation warnings.** Nullable parameters in `src/` are now declared
+  explicitly (`?Type $x = null`). The autoloaded Laravel HTTP helpers could emit the warning
+  in every process. Signatures stay compatible, including on PHP 7.3.
+
 ## [1.0.1] - 2026-12-22
 
 ### Security
@@ -56,5 +64,6 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   support robustly. Tracked by the archived `harden-laravel-cast-polyfill` OpenSpec change
   (the `openspec/changes/archive/` directory is local-only / gitignored).
 
+[1.0.2]: https://github.com/hmj1026/devkit/releases/tag/v1.0.2
 [1.0.1]: https://github.com/hmj1026/devkit/releases/tag/v1.0.1
 [1.0.0]: https://github.com/hmj1026/devkit/releases/tag/v1.0.0

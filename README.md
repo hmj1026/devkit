@@ -96,7 +96,7 @@ PHP 7.3 cells), so `composer stan` needs `phpstan` available — install it glob
 the CI `quality` job. The baseline (`phpstan-baseline.neon`) freezes the cross-version
 polyfill artifacts; new code must analyse clean.
 
-Reproduce a single CI cell locally (cleanup with `git checkout -- composer.json && composer install`):
+Reproduce a single CI cell locally (cleanup with `git checkout -- composer.json && composer update`):
 
 ```bash
 composer matrix:list                          # list every (php, laravel) cell

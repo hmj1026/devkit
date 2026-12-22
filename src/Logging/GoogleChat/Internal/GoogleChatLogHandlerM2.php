@@ -41,7 +41,7 @@ class GoogleChatLogHandlerM2 extends AbstractProcessingHandler
         $appName = '',
         $env = '',
         array $mentionMap = array(),
-        Psr18ClientInterface $httpClient = null,
+        ?Psr18ClientInterface $httpClient = null,
         $level = Logger::DEBUG,
         $bubble = true
     ) {

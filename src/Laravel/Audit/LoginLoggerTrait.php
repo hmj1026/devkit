@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Config;
 
 trait LoginLoggerTrait
 {
-    public function recordLogin($guard, Request $request, LoginLogTargetContract $target = null)
+    public function recordLogin($guard, Request $request, ?LoginLogTargetContract $target = null)
     {
         $agent = new AgentSupport();
         $target = $target ?: $this->resolveLoginLogTarget();

@@ -10,7 +10,7 @@ class HttpUriCacheAdapter extends HttpUri
 {
     public function __construct(
         Repository $cache,
-        HostResolverInterface $hostResolver = null,
+        ?HostResolverInterface $hostResolver = null,
         $cacheKey = 'devkit.asset_version',
         $ttl = 3600
     ) {

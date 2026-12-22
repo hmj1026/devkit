@@ -66,7 +66,7 @@ class Meta
      */
     protected $sequence = 0;
 
-    public function __construct(Title $title = null)
+    public function __construct(?Title $title = null)
     {
         $this->title = $title === null ? new Title() : $title;
     }

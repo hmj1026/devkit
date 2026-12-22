@@ -93,7 +93,7 @@ composer stan           # phpstan（level 5；需要 PATH 上有 phpstan —— 
 
 靜態分析在 PHP 8.2 上透過 PHPStan PHAR 執行（PHPStan 2.x 無法安裝在 PHP 7.3 格次），因此 `composer stan` 需要可用的 `phpstan` —— 請全域安裝，或直接使用 CI 的 `quality` job。baseline（`phpstan-baseline.neon`）凍結了跨版本的 polyfill 殘留誤判；新程式碼必須分析無誤。
 
-在本機重現單一 CI 格次（事後以 `git checkout -- composer.json && composer install` 清理）：
+在本機重現單一 CI 格次（事後以 `git checkout -- composer.json && composer update` 清理）：
 
 ```bash
 composer matrix:list                          # 列出每一個 (php, laravel) 格次

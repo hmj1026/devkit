@@ -84,6 +84,14 @@
         }
     },
     "config": {
+        "audit": {
+            "ignore": {
+                "laravel/framework": {
+                    "apply": "block",
+                    "reason": "Every supported major (6-11) has open advisories; without this composer update cannot resolve. composer audit still reports them."
+                }
+            }
+        },
         "sort-packages": true,
         "allow-plugins": {
             "composer/package-versions-deprecated": true

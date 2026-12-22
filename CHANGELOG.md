@@ -5,6 +5,19 @@ All notable changes to `hmj1026/devkit` are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Security
+
+- **Guzzle floor raised to `^7.19.1`** (was `^7.0`). Excludes releases affected by
+  GHSA-jxpx-53gf-mvvw (request header used as the HTTP proxy) and CVE-2026-69246
+  (host-check bypass). Still installs on PHP 7.3.
+- **`mtdowling/jmespath.php` below 2.9.4 is now a Composer conflict.** It arrives through
+  `aws/aws-sdk-php`; older releases allow code execution (CVE-2026-54133 and the shared
+  cache directory advisory).
+- `SECURITY.md` lists the minimum patched PHP releases for the critical PHP vulnerabilities
+  published from October to December 2026, which no library can fix.
+
 ## [1.0.0] - 2026-05-29
 
 ### Added

@@ -105,7 +105,7 @@
         ]
     },
     "scripts-descriptions": {
-        "matrix:install": "Install deps for a CI matrix cell. Usage: composer matrix:install -- <php> <laravel> [--lowest|--dry-run]. Cleanup afterwards: git checkout -- composer.json composer.lock && composer install",
+        "matrix:install": "Install deps for a CI matrix cell. Usage: composer matrix:install -- <php> <laravel> [--lowest|--dry-run]. Cleanup afterwards: git checkout -- composer.json && composer update",
         "matrix:list": "List every (php, laravel) cell declared in .github/workflows/tests.yml",
         "matrix:test": "Install matrix cell then run both core+laravel testsuites. Usage: composer matrix:test -- <php> <laravel>"
     },

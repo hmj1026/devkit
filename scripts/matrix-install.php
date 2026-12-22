@@ -23,7 +23,7 @@ declare(strict_types=1);
  * inline flow style that is regex-parseable.
  *
  * Cleanup after a matrix run:
- *   git checkout -- composer.json composer.lock && composer install
+ *   git checkout -- composer.json && composer update
  */
 
 const MATRIX_INSTALL_WORKFLOW = __DIR__ . '/../.github/workflows/tests.yml';
@@ -57,7 +57,7 @@ Options
   --help, -h  Show this help
 
 Cleanup
-  git checkout -- composer.json composer.lock && composer install
+  git checkout -- composer.json && composer update
 
 
 TXT

@@ -42,15 +42,13 @@ Thumbs.db
 
 # Local-only files
 .local/
-.claude/artifacts/
-.claude/settings.local.json
 .hyperweave/
 
 # OpenSpec working state — not design truth
 openspec/changes/**/tasks.md
 openspec/changes/archive/
 
-# OpenSpec generated skills/commands — installed globally (`openspec init --scope global`)
-.claude/commands/opsx/
-.claude/skills/openspec-*/
-.codex/skills/openspec-*/
+# AI agent harness — local only
+.claude/
+.codex/
+CLAUDE.local.md

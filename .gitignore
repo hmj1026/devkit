@@ -49,3 +49,8 @@ Thumbs.db
 # OpenSpec working state — not design truth
 openspec/changes/**/tasks.md
 openspec/changes/archive/
+
+# OpenSpec generated skills/commands — installed globally (`openspec init --scope global`)
+.claude/commands/opsx/
+.claude/skills/openspec-*/
+.codex/skills/openspec-*/

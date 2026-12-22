@@ -35,7 +35,7 @@ For diff-level blast-radius questions ("which of the 13 matrix cells could this 
 
 ## Change workflow
 
-OpenSpec is the SSOT for non-trivial changes. Skills under `.claude/skills/openspec-*` cover the lifecycle (new / continue / verify / archive). Memory `reference_openspec_workflow.md` documents the artifact-name gotcha (`specs` vs `spec-delta`). For small fixes that don't warrant a spec, follow the workflow in memory `feedback_workflow_review_first.md`.
+OpenSpec is the SSOT for non-trivial changes. The global `openspec-*` skills (`~/.agents/skills`, installed by `openspec init --scope global`) cover the lifecycle (new / continue / verify / archive). Memory `reference_openspec_workflow.md` documents the artifact-name gotcha (`specs` vs `spec-delta`). For small fixes that don't warrant a spec, follow the workflow in memory `feedback_workflow_review_first.md`.
 
 ## Composer scripts (entry points dhpk hooks consume)
 
